@@ -44,6 +44,9 @@
 📚 FATEC 2º Semestre - [Gerenciador de TG's](https://github.com/SquadTech-API/API-2/blob/main/README.md)
 - Projeto focado em um sistema para gerenciar Teses de Graduação.
 
+📚 FATEC 3º Semestre - [SISMED - SISTEMA INTEGRADO DE SAÚDE MILITAR](https://github.com/Eaglefatec/api03)
+- Projeto focado em um sistema para emissão de guias médicas, exames e controle administrativo de lisuras.
+
 📚 Aprendizado LLM - [Tenebra DB](https://github.com/ropcastr/tenebra-db)
 - Projeto focado em LLM (Ollama) de uma assistente de banco de dados que entende linguagem natural para criar, gerenciar e até aprender sobre DB's.
 
