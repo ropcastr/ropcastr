@@ -57,6 +57,11 @@
 - Projeto focado em auxiliar no aprendizado de redes e consulda de fundamentos e calculadoras de rede / sub-redes.
   **[🔗 Acessar a aplicação ao vivo](https://ropcastr.github.io/guia-visual-redes/)**
 
+📚 Open-TRCC - [Open-TRCC](https://github.com/ropcastr/Open-TRCC)
+- Projeto alternativo ao TRCC Control Software da Thermalright para controlar o display de seus watercoolers.
+  **[🔗 Acessar o release](https://github.com/ropcastr/Open-TRCC/releases)**
+  
+
 <br>
 
 ## Github
