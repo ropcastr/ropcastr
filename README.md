@@ -63,8 +63,11 @@
 📚 Open-TRCC - [Open-TRCC](https://github.com/ropcastr/Open-TRCC)
 - Projeto alternativo ao TRCC Control Software da Thermalright para controlar o display de seus watercoolers.
   **[🔗 Acessar o release](https://github.com/ropcastr/Open-TRCC/releases)**
-  
 
+📚 Devilish - [Devilish](https://github.com/ropcastr/devilish)
+- Projeto Open Source para auxiliar na configuração de um ambiente de desenvolvimento em mdistros linux.
+  **[🔗 Acessar o release](https://github.com/ropcastr/devilish/releases)**
+  
 <br>
 
 ## Github
